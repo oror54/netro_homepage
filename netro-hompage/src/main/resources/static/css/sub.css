@@ -1,0 +1,105 @@
+@charset "utf-8";
+.page-about{width: 100%; min-height: 100vh; padding-top: 85px;background-color: #030303; position: relative;}
+/* ============================================
+배경
+   ============================================ */
+.bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 0; pointer-events: none; min-height: 100%; overflow-x: hidden; perspective: 1000px;transition: all 0.3s;}
+.bg-deco {position: absolute; width: 680px;height: 680px; background-repeat: no-repeat;background-position: center;background-size: contain;opacity: 0; will-change: transform, opacity; transition: transform 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 1.2s ease-out; z-index: 1; transform-style: preserve-3d; transform: translateZ(200px) scale(0.8) rotateY(15deg);transition: all 0.3s;}
+.bg-deco.fade-in {opacity: .95; transform: translateZ(0) scale(1) rotateY(0deg);transition: all 0.3s;}
+
+.company .bg-base{ position:absolute; top: 0; left: 0; right: 0; bottom: 0; width: 100%; height: 100%; z-index: 0; background:radial-gradient(circle at 15% 10%, rgba(0, 140, 255, .12), transparent 42%), radial-gradient(circle at 85% 0%, rgba(255, 0, 140, .10), transparent 40%), linear-gradient(180deg, #42d7ed1c 0%, #0000002e 65%, #35529c05 100%);transition: all 0.3s;}
+.company .deco-left {left: -363px; top: -67px;background-image: url("/images/sub/bg/company-deco-left.png"); transition: all 0.3s;}
+.company .deco-right {right: -300px; top: -370px;width: 760px;height: 760px;background-image: url("/images/sub/bg/company-deco-right.png");transition: all 0.3s;}
+
+
+/* 반응형 */
+@media(max-width:1024px){
+   .company .deco-left{left: -460px; top: -100px;}
+   .company .deco-right{right: -340px; top: -430px;}
+}
+
+
+.container{position: relative; z-index: 1;}
+.container .wrap{max-width: 1680px; width: 100%; margin: 0 auto; padding: 0 40px 100px;display: flex;flex-direction: column; align-items: flex-start; gap: 16px;}
+
+
+/* ============================================
+페이지헤더
+   ============================================ */
+.container .page-header{height: 40rem;display: flex;flex-direction: column;  justify-content: center; align-items: flex-start; gap: 0rem;}
+.container .page-header .breadcrumb ol{display: flex; gap: 0.5rem; flex-direction: row; justify-content: flex-start; align-items: center;}
+.container .page-header .breadcrumb ol li{display: flex; flex-direction: row; align-items: center; justify-content: center;gap: 1rem;}
+.container .page-header .breadcrumb ol li .bc-home{width: 24px;height: 24px;display: flex; flex-direction: row; align-items: center; justify-content: center; transition: all 0.3s;}
+.container .page-header .breadcrumb ol li .bc-home i{width: 100%; height: 100%;background-image: url("/images/sub/home-icon.svg");background-size: contain; }
+.container .page-header .breadcrumb ol li span{font-size: 18px;font-weight: 200; line-height: 1.4; color: #fff;transition: all 0.3s;}
+.container .page-header .breadcrumb ol li span.bc-current{line-height: 1.4; font-size: 18px; font-weight: 600;}
+.container .page-header .breadcrumb ol li + li::before{content: ""; display: block; width: 24px; height: 24px; background-image: url("/images/sub/arrow-right-icon.svg"); background-repeat: no-repeat; background-position: center; background-size: contain;transition: all 0.3s;}
+.container .page-header .page-h1{font-size: 4.375rem; line-height: 1.2;font-weight: 600; color: #fff;transition: all 0.3s;}
+
+.container .main .contents{width: 100%; display: flex; flex-direction: column; gap: 150px;}
+.container .main .contents .content{width: 100%; display: flex;  flex-direction: column; gap: 100px;}
+
+
+/* 반응형 */
+@media(max-width:1024px) {
+   .container .page-header .breadcrumb ol li .bc-home{width: 18px; height: 18px;}
+   .container .page-header .breadcrumb ol li+li::before{width: 18px; height: 18px;}
+   .container .page-header .breadcrumb ol li span{font-size: 16px;}
+   .container .page-header .breadcrumb ol li span.bc-current{font-size: 16px;}
+   .container .page-header .page-h1{font-size: 3.5rem;}
+}
+@media(max-width:768px) {
+   .container .page-header .breadcrumb ol li span{font-size: 14px;}
+   .container .page-header .breadcrumb ol li span.bc-current{font-size: 14px;}
+   .container .page-header .page-h1{font-size: 2.5rem;}
+   .container .page-header .wrap{gap: 10px;}
+}
+@media(max-width:480px) {
+   .container .page-header .breadcrumb ol li span{font-size: 12px;}
+   .container .page-header .breadcrumb ol li span.bc-current{font-size: 12px;}
+   .container .page-header .page-h1{font-size: 2rem;}
+   .container .page-header .wrap{gap: 8px;}
+}
+
+
+/* ============================================
+회사소개
+   ============================================ */
+.company .main .main-text{width: 100%;}
+.company .main .main-text .text-wrap{width: 100%; display: flex; flex-direction: column; align-items: flex-start;  gap: 20px;}
+.company .main .main-text .text-wrap .titl{font-size: 2.5rem;  color: #fff; line-height: 1.4; letter-spacing: -0.5px; font-weight: 700; word-break: keep-all;}
+.company .main .main-text .text-wrap .decs{font-size: 1.125rem;letter-spacing: -0.75px; color: #257DD7; line-height: 1.4; font-weight: 500;word-break: keep-all;}
+
+
+.company .main .content .box-wrap{width: 100%;  display: flex;  flex-direction: row; align-items: center; justify-content: center;}
+.company .main .content .box-wrap .box{max-width: 600px;  width: 100%;  height: 400px;  display: flex;  flex-direction: column;  justify-content: space-between;  align-items: center;  padding: 50px;  background-color: #141414;  border-radius: 20px;}
+.company .main .content .box-wrap .box .icon.download{display: block; width: 110px; height: 110px;background-image: url("/images/sub/document-download-icon.svg"); background-repeat: no-repeat; background-position: center; background-size: contain;}
+.company .main .content .box-wrap .box .button-wrap{display: flex; flex-direction: column; align-items: center; gap: 20px;}
+.company .main .content .box-wrap .box .button-wrap p{font-size: 1.25rem; letter-spacing: -0.75px; color: #fff;  font-weight: 600;}
+.company .main .content .box-wrap .box .button-wrap .download-btn{font-size: 1rem; color: #fff;  font-weight: 700;  line-height: 1.4;  height: 50px;  letter-spacing: 0;  padding: 0 50px;  display: flex;  flex-direction: row;  align-items: center;  justify-content: center; border: 1px solid #fff;  border-radius: 50px; transition: all 0.3s;}
+.company .main .content .box-wrap .box .button-wrap .download-btn:hover{background-color: #ffffff; color: #030303;}
+
+
+.company .main .content .web-img{width: 100%;  display: flex;flex-direction: row;align-items: center; justify-content: center;transition: all 0.3s;}
+.company .main .content .mobile-img{width: 100%; display: none;flex-direction: row;align-items: center; justify-content: center;transition: all 0.3s;}
+.company .main .content .web-img img{max-width: 1250px; width: 100%; object-fit: contain;  transition: all 0.3s;}
+
+
+/* 반응형 */
+@media(max-width:1024px) {
+.company .main .main-text .text-wrap .titl{font-size: 1.7rem;}
+.company .main .main-text .text-wrap .decs{font-size: 0.9rem;}
+}
+
+@media(max-width:768px) {
+   .company .main .content .web-img{display: none;}
+   .company .main .content .mobile-img{display: flex;}
+   .company .main .content .mobile-img img{max-width: 500px; width: 100%; object-fit: contain; transition: all 0.3s;}
+   .company .main .main-text .text-wrap .titl{font-size: 1.5rem;}
+   .company .main .main-text .text-wrap .decs{font-size: 0.875rem;}
+}
+
+@media(max-width:480px){
+     .company .main .main-text .text-wrap .titl{font-size: 1.3rem;}
+   .company .main .main-text .text-wrap .decs{font-size: 0.75rem;}
+}

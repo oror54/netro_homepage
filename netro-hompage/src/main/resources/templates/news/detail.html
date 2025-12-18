@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+<head>
+    <title th:fragment="title">뉴스 상세 - NETRO</title>
+    <th:block th:fragment="head">
+        <!-- 페이지별 추가 head 내용 -->
+    </th:block>
+</head>
+<body>
+    <header th:fragment="header">
+        <th:block th:replace="~{layout/fragments/header :: header('news', ${activeSubMenu})}"></th:block>
+    </header>
+    
+    <div th:fragment="content">
+        <div class="page-content">
+            <div class="news-detail" th:if="${news}">
+                <h1 th:text="${news.title}">뉴스 제목</h1>
+                <div class="news-meta">
+                    <span class="date" th:text="${news.formattedDate}">2025-01-01</span>
+                </div>
+                <div class="news-content" th:if="${news.content}" th:utext="${news.content}">
+                    <!-- HTML content will be rendered here -->
+                </div>
+                <div class="news-actions">
+                    <a th:href="@{'/news/' + ${news.type}}">목록으로</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer th:fragment="footer">
+        <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
+    </footer>
+    
+    <th:block th:fragment="scripts">
+        <!-- 페이지별 추가 스크립트 -->
+        <style>
+            /* 뉴스 상세 페이지 스타일 */
+            .page-content {
+                max-width: 1200px;
+                width: 100%;
+                margin: 0 auto;
+                padding: 120px 40px 80px;
+            }
+            
+            .news-detail {
+                width: 100%;
+            }
+            
+            .news-detail h1 {
+                font-size: 2.5rem;
+                font-weight: 800;
+                color: #fff;
+                margin-bottom: 20px;
+                line-height: 1.4;
+                word-break: keep-all;
+            }
+            
+            .news-meta {
+                margin-bottom: 40px;
+                padding-bottom: 20px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .news-meta .date {
+                font-size: 1rem;
+                color: rgba(255, 255, 255, 0.6);
+            }
+            
+            /* 뉴스 콘텐츠 영역 */
+            .news-content {
+                font-size: 1.125rem;
+                line-height: 1.8;
+                color: #fff;
+                word-break: keep-all;
+            }
+            
+            .news-content p {
+                margin-bottom: 24px;
+            }
+            
+            .news-content h1,
+            .news-content h2,
+            .news-content h3,
+            .news-content h4,
+            .news-content h5,
+            .news-content h6 {
+                margin-top: 40px;
+                margin-bottom: 20px;
+                font-weight: 700;
+                color: #fff;
+            }
+            
+            .news-content h3 {
+                font-size: 1.75rem;
+            }
+            
+            .news-content ul,
+            .news-content ol {
+                margin: 20px 0;
+                padding-left: 30px;
+            }
+            
+            .news-content li {
+                margin-bottom: 10px;
+            }
+            
+            /* 이미지 스타일 - 텍스트와 자연스럽게 흐르도록 */
+            .news-content img {
+                width: 100%;
+                max-width: 100%;
+                height: auto;
+                display: block;
+                margin: 40px 0;
+                border-radius: 12px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            }
+            
+            /* 이미지 캡션 - 전체 너비로 자연스럽게 배치 */
+            .news-content figure {
+                width: 100%;
+                margin: 40px 0;
+                padding: 0;
+            }
+            
+            .news-content figure img {
+                width: 100%;
+                margin: 0;
+            }
+            
+            .news-content figcaption {
+                margin-top: 12px;
+                font-size: 0.875rem;
+                color: rgba(255, 255, 255, 0.6);
+                font-style: italic;
+                text-align: center;
+            }
+            
+            /* 텍스트와 이미지가 자연스럽게 흐르도록 */
+            .news-content p + figure,
+            .news-content figure + p,
+            .news-content p + img,
+            .news-content img + p {
+                margin-top: 40px;
+            }
+            
+            /* 제목 다음 이미지 간격 조정 */
+            .news-content h3 + figure,
+            .news-content h3 + img {
+                margin-top: 20px;
+            }
+            
+            /* 액션 버튼 */
+            .news-actions {
+                margin-top: 60px;
+                padding-top: 40px;
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .news-actions a {
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                padding: 12px 30px;
+                border: 1px solid #257DD7;
+                border-radius: 25px;
+                color: #257DD7;
+                text-decoration: none;
+                font-weight: 600;
+                transition: all 0.3s;
+            }
+            
+            .news-actions a:hover {
+                background-color: #257DD7;
+                color: #fff;
+            }
+            
+            /* 반응형 */
+            @media (max-width: 768px) {
+                .page-content {
+                    padding: 100px 20px 60px;
+                }
+                
+                .news-detail h1 {
+                    font-size: 1.75rem;
+                }
+                
+                .news-content {
+                    font-size: 1rem;
+                }
+                
+                .news-content img,
+                .news-content figure {
+                    margin: 30px 0;
+                }
+            }
+        </style>
+    </th:block>
+</body>
+</html>
+

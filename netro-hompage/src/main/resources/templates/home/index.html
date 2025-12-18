@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+
+<head>
+    <title th:fragment="title">Netro 홈페이지</title>
+    <th:block th:fragment="head">
+        <!-- 페이지별 추가 head 내용 -->
+        <link rel="stylesheet" th:href="@{/css/main.css}">
+        <link rel="stylesheet" th:href="@{/js/swiper/swiper-bundle.css}">
+    </th:block>
+</head>
+
+<body>
+    <header th:fragment="header">
+        <th:block th:replace="~{layout/fragments/header :: header('home', null)}"></th:block>
+    </header>
+
+    <main th:fragment="content" class="main">
+        <!-- 회사메인 -->
+        <section class="section01">
+            <div class="swiper main-swiper">
+                <div class="swiper-wrapper">
+                    <!-- 슬라이드 1 -->
+                    <div class="swiper-slide">
+                        <div class="slide-bg">
+                            <video class="bg-video video01" autoplay muted loop playsinline preload="auto"
+                                th:src="@{/images/main/main-section01.mp4}">
+                            </video>
+                            <div class="bg-overlay"></div>
+                        </div>
+                        <div class="slide-content">
+                            <h2 class="slide-title">NETRO</h2>
+                            <p class="slide-text">사람을 생각하는 따뜻한 기술, <br>ICT 전문기업 (주)네트로</p>
+                            <div class="slide-desc">
+                                <span class="desc">AI</span>
+                                <span class="desc">Digital Twin</span>
+                                <span class="desc">Smart City</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 슬라이드 2 -->
+                    <div class="swiper-slide">
+                        <div class="slide-bg">
+                            <video class="bg-video video02" autoplay muted loop playsinline preload="auto"
+                                th:src="@{/images/main/main_section01-02.mp4}">
+                            </video>
+                            <div class="bg-overlay"></div>
+                        </div>
+                        <div class="slide-content">
+                            <h2 class="slide-subtitle">AI SOLUTIONS</h2>
+                            <p class="slide-text">도시와 산업을 이해하는<br> AI 기반 데이터·플랫폼 솔루션</p>
+                            <div class="slide-desc">
+                                <span class="desc">AX Transformation</span>
+                                <span class="desc">AI Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 슬라이드 3 -->
+                    <div class="swiper-slide">
+                        <div class="slide-bg">
+                            <video class="bg-video video03" autoplay muted loop playsinline preload="auto"
+                                th:src="@{/images/main/main-section01-02.mp4}">
+                            </video>
+                            <div class="bg-overlay"></div>
+                        </div>
+                        <div class="slide-content">
+                            <h2 class="slide-subtitle">DIGITAL TWIN</h2>
+                            <p class="slide-text">현실을 디지털로 연결하고<br> AI로 예측하는 스마트한 의사결정</p>
+                            <div class="slide-desc">
+                                <span class="desc">Simulation</span>
+                                <span class="desc">Prediction</span>
+                                <span class="desc">Optimization</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 슬라이드 4 -->
+                    <div class="swiper-slide">
+                        <div class="slide-bg">
+                            <video class="bg-video video04" autoplay muted loop playsinline preload="auto"
+                                th:src="@{/images/main/main-section01-04.mp4}">
+                            </video>
+                            <div class="bg-overlay"></div>
+                        </div>
+                        <div class="slide-content">
+                            <h2 class="slide-subtitle">SMART & SAFE CITY</h2>
+                            <p class="slide-text">재난과 위험에 대비 하는<br> AI 기반 대응 체계 구축</p>
+                            <div class="slide-desc">
+                                <span class="desc">Safety</span>
+                                <span class="desc">Monitoring</span>
+                                <span class="desc">Integrated Control</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 슬라이드 5 -->
+                    <div class="swiper-slide">
+                        <div class="slide-bg">
+                            <video class="bg-video video05" autoplay muted loop playsinline preload="auto"
+                                th:src="@{/images/main/main_section01-05.mp4}">
+                            </video>
+                            <div class="bg-overlay"></div>
+                        </div>
+                        <div class="slide-content">
+                            <h2 class="slide-subtitle">NETRO</h2>
+                            <p class="slide-text">기술로 도시를 이해하고<br>AI로 더 나은 내일을 설계합니다</p>
+                            <div class="slide-desc">
+                                <span class="desc">BUILDING THE FUTURE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 페이징 -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+        <!-- 회사간단소개 -->
+        <section class="section02">
+            <div class="bg"></div>
+            <div class="wraper">
+                <div class="title">
+                    <p class="tit">WHAT WE DO</p>
+                    <p class="text">네트로는 ICT 기반의 인프라 구축부터 AI 데이터 분석, 스마트시티 솔루션까지 미래를 준비하는 기술을 제공합니다.</p>
+                </div>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon01.svg}" alt="IOT & NETWORK INFRA">
+                        </div>
+                        <h3 class="service-title">IOT & NETWORK INFRA</h3>
+                        <p class="service-desc">안정적인 데이터 연결을 위한 인프라 기반을 구축합니다.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon02.svg}" alt="AI DATA PLATFORM">
+                        </div>
+                        <h3 class="service-title">AI DATA PLATFORM</h3>
+                        <p class="service-desc">실시간 데이터 분석·예측이 가능한 플랫폼.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon03.svg}" alt="SMART CITY SOLUTION">
+                        </div>
+                        <h3 class="service-title">SMART CITY SOLUTION</h3>
+                        <p class="service-desc">도시 운영 효율을 높이는 통합 시스템.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon04.svg}" alt="SECURITY & MONITORING">
+                        </div>
+                        <h3 class="service-title">SECURITY & MONITORING</h3>
+                        <p class="service-desc">기업·도시의 안전을 지키는 관제 기술.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon05.svg}" alt="CUSTOM SYSTEM DEVELOPMENT">
+                        </div>
+                        <h3 class="service-title">CUSTOM SYSTEM DEVELOPMENT</h3>
+                        <p class="service-desc">산업별 맞춤 솔루션 개발.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <img th:src="@{/images/main/sec02_icon06.svg}" alt="CLOUD & SERVER">
+                        </div>
+                        <h3 class="service-title">CLOUD & SERVER</h3>
+                        <p class="service-desc">확장 가능한 서비스 운영 환경 제공.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 솔루션 -->
+        <section class="section03">
+            <div class="wraper">
+                <div class="title">
+                    <p class="tit">SOLUTIONS</p>
+                    <p class="sub-tit">INTELLIGENT SOLUTIONS THAT DRIVE FUTURE OPERATIONS</p>
+                    <p class="text">NETRO는 AI 기반 분석, 디지털 트윈, 통합 관제 기술을 통해 도시·시설·보안 환경을 더 정교하고 효율적으로 운영할 수 있는 지능형 솔루션을
+                        제공합니다.</p>
+                </div>
+                <div class="solution-grid">
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item01.jpg}" alt="Digital Twin System">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">디지털 트윈 시스템</h3>
+                                    <p class="desc">학습 기반의 인공지능(AI)을<br> 활용하여분석·예측·시뮬레이션</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item02.jpg}"
+                                alt="Manufacturing DX Platform">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">제조업 DX 플랫폼</h3>
+                                    <p class="desc">제조 공정의시뮬레이션 및 예측<br>가능한디지털트윈 플랫폼</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item03.jpg}" alt="AI Data Platform">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">AI 데이터 플랫폼</h3>
+                                    <p class="desc">실시간 데이터 수집 및 분석을 통한<br>공정 최적화와 예측 유지보수를지원</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item04.jpg}" alt="Digital and Green SW Development">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">디지털·그린 SW 개발</h3>
+                                    <p class="desc">수위, 영상등 데이터를 활용한<br>디지털 트윈 기반 재난·안전 통합 플랫폼</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item05.jpg}" alt="Data Dam Platform">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">데이터 댐 플랫폼</h3>
+                                    <p class="desc">광범위한 데이터를 "댐"에<br>가둬두고 필요한 곳에 사용</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="solution-item">
+                        <a href="" class="card">
+                            <img th:src="@{/images/main/sec03_item06.jpg}" alt="System Integration Platform">
+                            <div class="card-content">
+                                <div class="top"><span>VIEW</span><i class="view-icon"></i></div>
+                                <div class="bottom">
+                                    <h3 class="titl">시스템통합(SI)</h3>
+                                    <p class="desc">최적의 시스템 통합 구축을 위한<br>토탈 솔루션</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="button">
+                    <button class="more-btn"> <span>Read More</span> <i class="view-icon"></i></button>
+                </div>
+            </div>
+        </section>
+        <!-- 뉴스 -->
+        <section class="section04">
+            <div class="wraper">
+                <div class="title-wrap">
+                    <div class="title">
+                        <p class="tit">NEWS</p>
+                        <p class="sub-tit">We bring you the latest innovations and news from NETRO.</p>
+                        <p class="text">네트로의 최신 소식과 혁신 소식을 전해드립니다.</p>
+                    </div>
+                    <div class="news-navigation">
+                        <button class="news-prev-btn">
+                            <img th:src="@{/images/before-arrow-icon.svg}" alt="before">
+                        </button>
+                        <button class="news-next-btn">
+                            <img th:src="@{/images/after-arrow-icon.svg}" alt="after">
+                        </button>
+                    </div>
+                </div>
+                <div class="news-swiper-wrapper">
+                    <div class="swiper news-swiper">
+                        <div class="swiper-wrapper">
+                            <!-- 뉴스 카드 동적 생성 -->
+                            <div th:each="news : ${latestNews}" class="swiper-slide">
+                                <a th:href="@{/news/{id}(id=${news.id})}" class="news-card">
+                                    <div class="news-image">
+                                        <img th:src="@{${news.imageUrl}}" th:alt="${news.title}" alt="뉴스 이미지">
+                                    </div>
+                                    <div class="news-content">
+                                        <h3 class="news-title" th:text="${news.title}">뉴스 제목</h3>
+                                        <p class="news-date" th:text="${news.formattedDate}">2025.01.01</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="button">
+                    <a th:href="@{/news/news}" class="more-btn">
+                        <span>Read More</span>
+                        <i class="view-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- 파트너사 -->
+        <section class="section05">
+            <div class="bg"></div>
+            <div class="wraper">
+                <div class="title-wrap">
+                    <div class="title">
+                        <p class="tit">OUR PARTNERS</p>
+                        <p class="sub-tit">NETRO builds intelligent cities with trusted partners.</p>
+                        <p class="text">NETRO는 신뢰할 수 있는 파트너와 함께 지능형 도시와 AI 솔루션을 만들어갑니다.</p>
+                    </div>
+                </div>
+                <div class="partners">
+                    <div class="partners-wrap">
+                        <div class="partners-slide slide1">
+                            <a href="https://innodep.co.kr/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner1.png}" alt="이노뎁"></a>
+                            <a href="http://www.in-con.biz/kr/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner2.png}" alt="인콘"></a>
+                            <a href="https://www.kolonbenit.com/main/index.do" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner3.png}" alt="코오롱베니트"></a>
+                            <a href="https://geomex.co.kr/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner4.png}" alt="지오멕스소프트"></a>
+                            <a href="http://www.acnt.co.kr/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner5.png}" alt="에이씨앤티시스템"></a>
+                            <a href="http://www.seoitv.com/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner6.png}" alt="주식회사세오"></a>
+                            <a href="http://pharossvc.com/" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner7.png}" alt="파로스"></a>
+                            <a href="https://www.uniwide.co.kr/index.do" target="_blank"><img
+                                    th:src="@{/images/main/logo/partners/partner8.png}" alt="유니와이드"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 고객사 -->
+        <section class="section06">
+            <div class="bg"></div>
+            <div class="wraper">
+                <div class="title-wrap">
+                    <div class="title">
+                        <p class="tit">OUR CLIENTS</p>
+                        <p class="sub-tit">Trusted by public institutions and enterprises.</p>
+                        <p class="text">NETRO의 솔루션을 신뢰하는 공공기관과 기업 고객입니다.</p>
+                    </div>
+                </div>
+                <div class="clients">
+                    <div class="clients-wrap">
+                        <!-- 첫 번째 줄: 오른쪽에서 왼쪽으로 -->
+                        <div class="clients-row slide1-row">
+                            <div class="clients-row-inner">
+                                <div class="clients-slide slide1">
+                                    <a href="https://www.guro.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client1.png}" alt="구로"></a>
+                                    <a href="https://www.dongjak.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client2.png}" alt="동작"></a>
+                                    <a href="https://www.icbp.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client3.png}" alt="부평"></a>
+                                    <a href="https://www.sdm.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client4.png}" alt="서대문"></a>
+                                    <a href="seocho.go.kr" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client5.png}" alt="서초"></a>
+                                    <a href="https://www.songpa.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client6.png}" alt="송파"></a>
+                                    <a href="https://www.jungnang.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client7.png}" alt="중랑"></a>
+                                    <a href="https://www.ydp.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client8.png}" alt="영등포"></a>
+                                    <a href="https://www.yangcheon.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client9.png}" alt="양천구"></a>
+                                    <a href="https://www.seo.incheon.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client10.png}" alt="인천서구"></a>
+                                    <a href="https://www.ganghwa.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client11.png}" alt="강화"></a>
+                                    <a href="https://www.guri.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client12.png}" alt="구리"></a>
+                                    <a href="https://www.yeoju.go.kr/intro/intro.html" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client13.png}" alt="여주"></a>
+                                    <a href="https://www.yongin.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client14.png}" alt="용인"></a>
+                                    <a href="https://www.pyeongtaek.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client15.png}" alt="평택"></a>
+                                    <a href="https://www.gp.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client16.png}" alt="가평"></a>
+                                    <a href="https://www.gccity.go.kr/main.do" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client17.png}" alt="과천"></a>
+                                    <a href="https://www.chuncheon.go.kr/cityhall/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client18.png}" alt="춘천"></a>
+                                    <a href="https://www.yanggu.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client19.png}" alt="양구"></a>
+                                    <a href="https://www.cwg.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client20.png}" alt="철원"></a>
+                                    <a href="https://www.sejong.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client21.png}" alt="세종"></a>
+                                    <a href="https://www.eumseong.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client22.png}" alt="음성"></a>
+                                    <a href="https://www.jecheon.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client23.png}" alt="제천"></a>
+                                    <a href="https://www.jincheon.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client24.png}" alt="진천"></a>
+                                    <a href="https://gyeryong.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client25.png}" alt="계룡"></a>
+                                    <a href="https://nonsan.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client26.png}" alt="논산"></a>
+                                    <a href="https://www.dangjin.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client27.png}" alt="당진"></a>
+                                    <a href="https://www.buyeo.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client28.png}" alt="부여"></a>
+                                    <a href="https://www.seocheon.go.kr/kor.do" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client29.png}" alt="서천"></a>
+                                    <a href="https://www.cheonan.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client30.png}" alt="천안"></a>
+                                    <a href="https://www.gongju.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client31.png}" alt="공주"></a>
+                                    <a href="https://www.geumsan.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client32.png}" alt="금산"></a>
+                                    <a href="https://www.goesan.go.kr/" target="_blank"><img
+                                            th:src="@{/images/main/logo/clients/client33.png}" alt="괴산"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 두 번째 줄: 왼쪽에서 오른쪽으로 -->
+                    <div class="clients-row slide2-row">
+                        <div class="clients-row-inner">
+                            <div class="clients-slide slide2">
+                                <!-- slide2에 나머지 로고들을 여기에 배치 (총 32개 권장) -->
+                                <a href="https://www.boeun.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client34.png}" alt="보은"></a>
+                                <a href="https://dong.daegu.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client35.png}" alt="대구동구"></a>
+                                <a href="https://www.nam.daegu.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client36.png}" alt="대구남구"></a>
+                                <a href="https://www.dalseong.daegu.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client37.png}" alt="대구달성군"></a>
+                                <a href="https://www.jung.daegu.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client38.png}" alt="대구중구"></a>
+                                <a href="https://www.dgs.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client39.png}" alt="대구서구"></a>
+                                <a href="https://www.sangju.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client40.png}" alt="상주"></a>
+                                <a href="https://www.andong.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client41.png}" alt="안동"></a>
+                                <a href="https://www.yc.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client42.png}" alt="영천"></a>
+                                <a href="https://www.yyg.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client43.png}" alt="영양"></a>
+                                <a href="https://www.gbmg.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client44.png}" alt="문경"></a>
+                                <a href="https://www.usc.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client45.png}" alt="의성"></a>
+                                <a href="https://www.cs.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client46.png}" alt="청송"></a>
+                                <a href="https://www.cheongdo.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client47.png}" alt="청도"></a>
+                                <a href="https://www.gumi.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client48.png}" alt="구미"></a>
+                                <a href="https://www.gc.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client49.png}" alt="김천"></a>
+                                <a href="https://www.junggu.ulsan.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client50.png}" alt="울산중구"></a>
+                                <a href="https://www.bukgu.ulsan.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client51.png}" alt="울산븍구"></a>
+                                <a href="https://www.pohang.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client52.png}" alt="포항"></a>
+                                <a href="https://www.namhae.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client53.png}" alt="남해"></a>
+                                <a href="https://www.miryang.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client54.png}" alt="밀양"></a>
+                                <a href="https://www.gwangju.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client55.png}" alt="광주"></a>
+                                <a href="https://www.gwangsan.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client56.png}" alt="광산"></a>
+                                <a href="https://www.mokpo.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client57.png}" alt="목포"></a>
+                                <a href="https://www.yeongam.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client58.png}" alt="영암"></a>
+                                <a href="https://www.gangdong.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client59.png}" alt="강동"></a>
+                                <a href="https://www.jejusi.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client60.png}" alt="제주"></a>
+                                <a href="https://www.ulleung.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client61.png}" alt="울릉"></a>
+                                <a href="https://www.ycg.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client62.png}" alt="예천"></a>
+                                <a href="https://www.sj.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client63.png}" alt="성주"></a>
+                                <a href="https://www.goryeong.go.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client64.png}" alt="고령"></a>
+                                <a href="https://www.buk.daegu.kr/" target="_blank"><img
+                                        th:src="@{/images/main/logo/clients/client65.png}" alt="대구북구"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer th:fragment="footer">
+        <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
+    </footer>
+
+    <th:block th:fragment="scripts">
+        <!-- 페이지별 추가 스크립트 -->
+        <script th:src="@{/js/swiper/swiper-bundle.js}"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // 비디오 로드 확인 및 재시도
+                const videos = document.querySelectorAll('.bg-video');
+
+                videos.forEach(function (video) {
+                    console.log('비디오 요소:', video);
+                    console.log('비디오 소스:', video.src);
+
+                    // 에러 이벤트 리스너
+                    video.addEventListener('error', function (e) {
+                        console.error('비디오 로드 실패:', video.error);
+                        if (video.error) {
+                            console.error('에러 코드:', video.error.code);
+                            console.error('에러 메시지:', video.error.message);
+                        }
+                    });
+
+                    // 비디오 로드 성공 이벤트
+                    video.addEventListener('loadedmetadata', function () {
+                        console.log('비디오 메타데이터 로드 완료:', video.videoWidth, 'x', video.videoHeight);
+                    });
+
+                    video.addEventListener('loadeddata', function () {
+                        console.log('비디오 데이터 로드 완료');
+                        // 비디오가 로드되면 재생 시도
+                        const playPromise = video.play();
+                        if (playPromise !== undefined) {
+                            playPromise.then(function () {
+                                console.log('비디오 재생 성공');
+                            }).catch(function (error) {
+                                console.warn('비디오 자동 재생 실패:', error);
+                            });
+                        }
+                    });
+
+                    video.addEventListener('canplay', function () {
+                        console.log('비디오 재생 가능');
+                    });
+
+                    video.addEventListener('canplaythrough', function () {
+                        console.log('비디오 버퍼링 완료, 재생 가능');
+                    });
+
+                    // 비디오 로드 강제 시도
+                    if (video.readyState === 0) {
+                        video.load();
+                    }
+                });
+
+                // 슬라이드 유지 시간 (밀리초)
+                const slideDuration = 5000; // 5초
+
+                // CSS 변수로 애니메이션 시간 설정
+                document.documentElement.style.setProperty('--slide-duration', slideDuration + 'ms');
+
+                const swiper = new Swiper('.main-swiper', {
+                    loop: false,
+                    autoplay: {
+                        delay: slideDuration,
+                        disableOnInteraction: false,
+                    },
+                    speed: 1000,
+                    effect: 'fade',
+                    fadeEffect: {
+                        crossFade: true
+                    },
+                    pagination: {
+                        el: '.swiper-pagination',
+                        clickable: true,
+                        type: 'bullets',
+                    },
+                    on: {
+                        init: function () {
+                            // 초기 로드 시 현재 슬라이드의 페이지네이션 애니메이션
+                            startPaginationAnimation(this.activeIndex);
+                        },
+                        slideChange: function () {
+                            // 슬라이드 변경 시 현재 슬라이드의 비디오 재생
+                            const activeSlide = this.slides[this.activeIndex];
+                            const video = activeSlide.querySelector('.bg-video');
+                            if (video) {
+                                video.currentTime = 0;
+                                video.play().catch(function (error) {
+                                    console.warn('비디오 재생 실패:', error);
+                                });
+                            }
+                            // 슬라이드 변경 시 이전 슬라이드의 bullet 완료 처리 및 현재 슬라이드 애니메이션 시작
+                            const bullets = document.querySelectorAll('.section01 .swiper-pagination-bullet');
+                            const prevIndex = this.previousIndex !== undefined ? this.previousIndex : this.activeIndex;
+
+                            // 이전 슬라이드의 bullet이 애니메이션 중이면 완료 처리
+                            if (bullets[prevIndex] && bullets[prevIndex].classList.contains('animate-fill')) {
+                                bullets[prevIndex].classList.remove('animate-fill');
+                                bullets[prevIndex].classList.add('filled');
+                            }
+
+                            // 현재 슬라이드의 페이지네이션 애니메이션 시작
+                            startPaginationAnimation(this.activeIndex);
+                        },
+                        autoplayStart: function () {
+                            // autoplay 시작 시 애니메이션 재시작
+                            startPaginationAnimation(this.activeIndex);
+                        },
+                        autoplayStop: function () {
+                            // autoplay 중지 시 애니메이션 중지 (선택사항)
+                        }
+                    }
+                });
+
+                // 페이지네이션 클릭 시 애니메이션 재시작
+                const paginationEl = document.querySelector('.swiper-pagination');
+                if (paginationEl) {
+                    paginationEl.addEventListener('click', function () {
+                        setTimeout(function () {
+                            startPaginationAnimation(swiper.activeIndex);
+                        }, 100);
+                    });
+                }
+
+                // 현재 활성 슬라이드의 페이지네이션 채우기 애니메이션 함수
+                function startPaginationAnimation(activeIndex) {
+                    const bullets = document.querySelectorAll('.section01 .swiper-pagination-bullet');
+
+                    // 모든 bullet의 애니메이션 상태 초기화
+                    bullets.forEach(function (bullet, index) {
+                        // 현재 슬라이드 이전의 bullet들은 filled 상태 유지
+                        if (index < activeIndex) {
+                            bullet.classList.remove('animate-fill');
+                            bullet.classList.add('filled');
+                        }
+                        // 현재 슬라이드의 bullet은 애니메이션 시작
+                        else if (index === activeIndex) {
+                            bullet.classList.remove('filled');
+                            bullet.classList.remove('animate-fill');
+                            void bullet.offsetWidth; // 리플로우로 애니메이션 초기화
+                            bullet.classList.add('animate-fill');
+                        }
+                        // 현재 슬라이드 이후의 bullet들은 초기 상태
+                        else {
+                            bullet.classList.remove('filled');
+                            bullet.classList.remove('animate-fill');
+                        }
+                    });
+                }
+
+                // 페이지네이션 bullet에 애니메이션 종료 이벤트 연결
+                function bindBulletAnimationEnd() {
+                    const bullets = document.querySelectorAll('.section01 .swiper-pagination-bullet');
+
+                    bullets.forEach(function (bullet) {
+                        bullet.addEventListener('animationend', function () {
+                            // 애니메이션이 끝나면 영구 채워진 상태로 전환
+                            if (bullet.classList.contains('animate-fill')) {
+                                bullet.classList.remove('animate-fill');
+                                bullet.classList.add('filled');
+                            }
+                        });
+                    });
+                }
+
+                bindBulletAnimationEnd();
+
+                // 뉴스 슬라이드 초기화
+                // 화면 너비의 50%를 계산하여 마지막 슬라이드가 중간에서 멈추도록 설정
+                const calculateOffsetAfter = function () {
+                    return window.innerWidth * 0.5;
+                };
+
+                const newsSwiper = new Swiper('.news-swiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 30,
+                    loop: false,
+                    slidesOffsetAfter: calculateOffsetAfter(),
+                    navigation: {
+                        nextEl: '.news-next-btn',
+                        prevEl: '.news-prev-btn',
+                    },
+                    breakpoints: {
+                        320: {
+                            slidesPerView: 1,
+                            spaceBetween: 20,
+                            slidesOffsetAfter: 0,
+                        },
+                        376: {
+                            slidesPerView: 1.5,
+                            spaceBetween: 20,
+                            slidesOffsetAfter: calculateOffsetAfter(),
+                        },
+                        768: {
+                            slidesPerView: 2,
+                            spaceBetween: 24,
+                            slidesOffsetAfter: calculateOffsetAfter(),
+                        },
+                        1024: {
+                            slidesPerView: 3,
+                            spaceBetween: 30,
+                            slidesOffsetAfter: calculateOffsetAfter(),
+                        },
+                        1440: {
+                            slidesPerView: 4,
+                            spaceBetween: 30,
+                            slidesOffsetAfter: calculateOffsetAfter(),
+                        },
+                        1920: {
+                            slidesPerView: 5,
+                            spaceBetween: 30,
+                            slidesOffsetAfter: calculateOffsetAfter(),
+                        },
+                    },
+                    on: {
+                        resize: function () {
+                            // 화면 크기 변경 시 여백 재계산
+                            if (window.innerWidth >= 376 && window.innerWidth < 768) {
+                                this.params.slidesOffsetAfter = calculateOffsetAfter();
+                            } else if (window.innerWidth >= 768) {
+                                this.params.slidesOffsetAfter = calculateOffsetAfter();
+                            } else {
+                                this.params.slidesOffsetAfter = 0;
+                            }
+                            this.update();
+                        }
+                    }
+                });
+
+                // 파트너 슬라이드 무한 반복을 위한 복제
+                const partnersSlide = document.querySelector('.partners-slide');
+                const partnersWrap = document.querySelector('.partners-wrap');
+                if (partnersSlide && partnersWrap) {
+                    const clone = partnersSlide.cloneNode(true);
+                    partnersWrap.appendChild(clone);
+                }
+
+                // 클라이언트 슬라이드 무한 반복을 위한 복제 (각 줄마다)
+                const clientsRow1 = document.querySelector('.clients-row.slide1-row .clients-row-inner');
+                const clientsRow2 = document.querySelector('.clients-row.slide2-row .clients-row-inner');
+
+                if (clientsRow1) {
+                    const slide1 = clientsRow1.querySelector('.clients-slide.slide1');
+                    if (slide1) {
+                        const clone1 = slide1.cloneNode(true);
+                        clientsRow1.appendChild(clone1);
+                    }
+                }
+
+                if (clientsRow2) {
+                    const slide2 = clientsRow2.querySelector('.clients-slide.slide2');
+                    if (slide2 && slide2.children.length > 0) {
+                        const clone2 = slide2.cloneNode(true);
+                        clientsRow2.appendChild(clone2);
+                    }
+                }
+
+            });
+        </script>
+    </th:block>
+</body>
+
+</html>

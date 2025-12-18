@@ -1,0 +1,180 @@
+<header class="header" id="header" th:fragment="header(activeMenu, activeSubMenu)">
+	<div class="header-inner">
+		<div class="logo">
+			<a th:href="@{/}">
+				<img th:src="@{/images/logo_white.svg}" alt="NETRO">
+			</a>
+		</div>
+		
+		<nav class="nav">
+			<ul class="gnb">
+				<li class="depth1">
+					<ul class="dpt1-list">
+						<li class="dpt1 has-submenu" th:classappend="${activeMenu == 'about'} ? 'active'">
+							<a th:href="@{/about/company}">ABOUT</a>
+							<ul class="depth2">
+								<li class="dpt2" th:classappend="${activeSubMenu == 'company'} ? 'active'">
+									<a th:href="@{/about/company}">
+										<span>회사소개</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'ceo'} ? 'active'">
+									<a th:href="@{/about/ceo}">
+										<span>CEO 인사말</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'history'} ? 'active'">
+									<a th:href="@{/about/history}">
+										<span>연혁</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'awards'} ? 'active'">
+									<a th:href="@{/about/awards}">
+										<span>수상/인증</span>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li class="dpt1 has-submenu" th:classappend="${activeMenu == 'solution'} ? 'active'">
+							<a th:href="@{/solution/digital-twin}">SOLUTION</a>
+							<ul class="depth2">
+								<li class="dpt2" th:classappend="${activeSubMenu == 'digital-twin'} ? 'active'">
+									<a th:href="@{/solution/digital-twin}">
+										<span>디지털 트윈 시스템</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'manufacturing-dx'} ? 'active'">
+									<a th:href="@{/solution/manufacturing-dx}">
+										<span>제조업 DX 플랫폼</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'ai-data-platform'} ? 'active'">
+									<a th:href="@{/solution/ai-data-platform}">
+										<span>AI 데이터 플랫폼</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'digital-green-sw'} ? 'active'">
+									<a th:href="@{/solution/digital-green-sw}">
+										<span>디지털·그린 SW 개발</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'data-dam'} ? 'active'">
+									<a th:href="@{/solution/data-dam}">
+										<span>데이터 댐 플랫폼</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'system-integration'} ? 'active'">
+									<a th:href="@{/solution/system-integration}">
+										<span>시스템통합(SI)</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'subscription-business'} ? 'active'">
+									<a th:href="@{/solution/subscription-business}">
+										<span>구독 비즈니스 플랫폼</span>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li class="dpt1 has-submenu" th:classappend="${activeMenu == 'news'} ? 'active'">
+							<a th:href="@{/news/news}">NEWS</a>
+							<ul class="depth2">
+								<li class="dpt2" th:classappend="${activeSubMenu == 'news'} ? 'active'">
+									<a th:href="@{/news/news}">
+										<span>뉴스</span>
+									</a>
+								</li>
+								<li class="dpt2" th:classappend="${activeSubMenu == 'blog'} ? 'active'">
+									<a th:href="@{/news/blog}">
+										<span>블로그</span>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li class="dpt1" th:classappend="${activeMenu == 'contact'} ? 'active'">
+							<a th:href="@{/contact}">CONTACT US</a>
+						</li>
+						<li class="dpt1" th:classappend="${activeMenu == 'location'} ? 'active'">
+							<a th:href="@{/location}">LOCATION</a>
+						</li>
+					</ul>
+				</li>
+			</ul>
+		</nav>
+		
+		<!-- 모바일 메뉴 버튼 -->
+		<button class="mobile-btn" type="button" aria-label="메뉴 열기">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+	</div>
+	
+	<!-- 모바일 메뉴 -->
+	<div class="mobile-menu" id="mobile-menu">
+		<div class="mobile-menu-bg"></div>
+		<nav class="mobile-nav">
+				<ul class="mobile-gnb">
+					<li class="mobile-depth1 has-submenu" th:classappend="${activeMenu == 'about'} ? 'active'">
+						<a href="#" class="mobile-submenu-toggle">ABOUT</a>
+						<ul class="mobile-depth2">
+							<li th:classappend="${activeSubMenu == 'company'} ? 'active'">
+								<a th:href="@{/about/company}">회사소개</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'ceo'} ? 'active'">
+								<a th:href="@{/about/ceo}">CEO 인사말</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'history'} ? 'active'">
+								<a th:href="@{/about/history}">연혁</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'awards'} ? 'active'">
+								<a th:href="@{/about/awards}">수상/인증</a>
+							</li>
+						</ul>
+					</li>
+					<li class="mobile-depth1 has-submenu" th:classappend="${activeMenu == 'solution'} ? 'active'">
+						<a href="#" class="mobile-submenu-toggle">SOLUTION</a>
+						<ul class="mobile-depth2">
+							<li th:classappend="${activeSubMenu == 'digital-twin'} ? 'active'">
+								<a th:href="@{/solution/digital-twin}">디지털 트윈 시스템</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'manufacturing-dx'} ? 'active'">
+								<a th:href="@{/solution/manufacturing-dx}">제조업 DX 플랫폼</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'ai-data-platform'} ? 'active'">
+								<a th:href="@{/solution/ai-data-platform}">AI 데이터 플랫폼</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'digital-green-sw'} ? 'active'">
+								<a th:href="@{/solution/digital-green-sw}">디지털·그린 SW 개발</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'data-dam'} ? 'active'">
+								<a th:href="@{/solution/data-dam}">데이터 댐 플랫폼</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'system-integration'} ? 'active'">
+								<a th:href="@{/solution/system-integration}">시스템통합(SI)</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'subscription-business'} ? 'active'">
+								<a th:href="@{/solution/subscription-business}">구독 비즈니스 플랫폼</a>
+							</li>
+						</ul>
+					</li>
+					<li class="mobile-depth1 has-submenu" th:classappend="${activeMenu == 'news'} ? 'active'">
+						<a href="#" class="mobile-submenu-toggle">NEWS</a>
+						<ul class="mobile-depth2">
+							<li th:classappend="${activeSubMenu == 'news'} ? 'active'">
+								<a th:href="@{/news/news}">뉴스</a>
+							</li>
+							<li th:classappend="${activeSubMenu == 'blog'} ? 'active'">
+								<a th:href="@{/news/blog}">블로그</a>
+							</li>
+						</ul>
+					</li>
+					<li class="mobile-depth1" th:classappend="${activeMenu == 'contact'} ? 'active'">
+						<a th:href="@{/contact}">CONTACT US</a>
+					</li>
+					<li class="mobile-depth1" th:classappend="${activeMenu == 'location'} ? 'active'">
+						<a th:href="@{/location}">LOCATION</a>
+					</li>
+				</ul>
+			</nav>
+	</div>
+</header>

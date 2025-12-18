@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+<head>
+    <title th:fragment="title">NEWS - NETRO</title>
+    <th:block th:fragment="head">
+        <!-- 페이지별 추가 head 내용 -->
+    </th:block>
+</head>
+<body>
+    <header th:fragment="header">
+        <th:block th:replace="~{layout/fragments/header :: header('news', ${activeSubMenu})}"></th:block>
+    </header>
+    
+    <div th:fragment="content">
+        <div class="page-content">
+            <h1>NEWS</h1>
+            <div class="news-list">
+                <!-- 뉴스 목록 -->
+                <ul id="newsList">
+                    <li th:each="news, iterStat : ${newsList}" 
+                        th:classappend="${iterStat.index >= 5} ? 'news-item hidden'" 
+                        class="news-item"
+                        th:attr="data-index=${iterStat.index}">
+                        <a th:href="@{/news/{id}(id=${news.id})}" th:text="${news.title}">뉴스 제목</a>
+                        <span class="date" th:text="${news.formattedDate}">2025-01-01</span>
+                    </li>
+                </ul>
+                <div class="load-more-wrapper" th:if="${#lists.size(newsList) > 5}">
+                    <button type="button" class="load-more-btn" id="loadMoreBtn">
+                        <span>더보기</span>
+                        <i class="view-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer th:fragment="footer">
+        <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
+    </footer>
+    
+    <th:block th:fragment="scripts">
+        <!-- 페이지별 추가 스크립트 -->
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const loadMoreBtn = document.getElementById('loadMoreBtn');
+                const newsItems = document.querySelectorAll('.news-item');
+                const itemsPerPage = 5;
+                let visibleCount = 5;
+
+                if (loadMoreBtn && newsItems.length > itemsPerPage) {
+                    loadMoreBtn.addEventListener('click', function() {
+                        // 다음 5개 항목 표시
+                        for (let i = visibleCount; i < visibleCount + itemsPerPage && i < newsItems.length; i++) {
+                            newsItems[i].classList.remove('hidden');
+                        }
+                        
+                        visibleCount += itemsPerPage;
+                        
+                        // 모든 항목이 표시되면 버튼 숨김
+                        if (visibleCount >= newsItems.length) {
+                            loadMoreBtn.closest('.load-more-wrapper').style.display = 'none';
+                        }
+                    });
+                } else if (loadMoreBtn) {
+                    // 항목이 5개 이하면 버튼 숨김
+                    loadMoreBtn.closest('.load-more-wrapper').style.display = 'none';
+                }
+            });
+        </script>
+        <style>
+            .news-item.hidden {
+                display: none;
+            }
+            .load-more-wrapper {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 40px;
+            }
+            .load-more-btn {
+                height: 50px;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                padding: 0 50px;
+                border: 1px solid #257DD7;
+                border-radius: 25px;
+                background-color: transparent;
+                transition: all 0.3s;
+                cursor: pointer;
+            }
+            .load-more-btn span {
+                font-size: 1.25rem;
+                font-weight: 800;
+                color: #257DD7;
+                line-height: 1.4;
+                transition: all 0.3s;
+            }
+            .load-more-btn .view-icon {
+                width: 24px;
+                height: 24px;
+                background: url(/images/view-icon.svg) 50% 50% no-repeat;
+                background-size: contain;
+                transition: all 0.3s;
+            }
+            .load-more-btn:hover {
+                background-color: #257DD7;
+            }
+            .load-more-btn:hover span {
+                color: #ffffff;
+            }
+            .load-more-btn:hover .view-icon {
+                background: url(/images/view-white-icon.svg) 50% 50% no-repeat;
+                background-size: contain;
+            }
+        </style>
+    </th:block>
+</body>
+</html>
+

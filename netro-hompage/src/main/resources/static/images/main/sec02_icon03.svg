@@ -1,0 +1,62 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_1_2183" fill="white">
+<rect x="25.2222" y="25.2222" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="25.2222" y="25.2222" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-1-inside-1_1_2183)"/>
+<mask id="path-2-inside-2_1_2183" fill="white">
+<rect x="21.0557" y="25.2222" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="25.2222" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-2-inside-2_1_2183)"/>
+<mask id="path-3-inside-3_1_2183" fill="white">
+<rect x="25.2222" y="21.0556" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="25.2222" y="21.0556" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-3-inside-3_1_2183)"/>
+<mask id="path-4-inside-4_1_2183" fill="white">
+<rect x="25.2222" y="16.8889" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="25.2222" y="16.8889" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-4-inside-4_1_2183)"/>
+<mask id="path-5-inside-5_1_2183" fill="white">
+<rect x="21.0557" y="12.7222" width="6.94444" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="12.7222" width="6.94444" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-5-inside-5_1_2183)"/>
+<mask id="path-6-inside-6_1_2183" fill="white">
+<rect x="12.7222" y="25.2222" width="6.94444" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="12.7222" y="25.2222" width="6.94444" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-6-inside-6_1_2183)"/>
+<mask id="path-7-inside-7_1_2183" fill="white">
+<rect x="12.7222" y="16.8889" width="6.94444" height="6.94444" rx="0.5"/>
+</mask>
+<rect x="12.7222" y="16.8889" width="6.94444" height="6.94444" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-7-inside-7_1_2183)"/>
+<mask id="path-8-inside-8_1_2183" fill="white">
+<rect x="3" y="16.8889" width="8.33333" height="11.1111" rx="0.5"/>
+</mask>
+<rect x="3" y="16.8889" width="8.33333" height="11.1111" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-8-inside-8_1_2183)"/>
+<mask id="path-9-inside-9_1_2183" fill="white">
+<rect x="3" y="3" width="8.33333" height="12.5" rx="0.5"/>
+</mask>
+<rect x="3" y="3" width="8.33333" height="12.5" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-9-inside-9_1_2183)"/>
+<mask id="path-10-inside-10_1_2183" fill="white">
+<rect x="12.7222" y="3" width="6.94444" height="8.33333" rx="0.5"/>
+</mask>
+<rect x="12.7222" y="3" width="6.94444" height="8.33333" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-10-inside-10_1_2183)"/>
+<mask id="path-11-inside-11_1_2183" fill="white">
+<rect x="12.7222" y="12.7222" width="6.94444" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="12.7222" y="12.7222" width="6.94444" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-11-inside-11_1_2183)"/>
+<mask id="path-12-inside-12_1_2183" fill="white">
+<rect x="21.0557" y="8.55556" width="6.94444" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="8.55556" width="6.94444" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-12-inside-12_1_2183)"/>
+<mask id="path-13-inside-13_1_2183" fill="white">
+<rect x="21.0557" y="3" width="6.94444" height="4.16667" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="3" width="6.94444" height="4.16667" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-13-inside-13_1_2183)"/>
+<mask id="path-14-inside-14_1_2183" fill="white">
+<rect x="21.0557" y="16.8889" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="16.8889" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-14-inside-14_1_2183)"/>
+<mask id="path-15-inside-15_1_2183" fill="white">
+<rect x="21.0557" y="21.0556" width="2.77778" height="2.77778" rx="0.5"/>
+</mask>
+<rect x="21.0557" y="21.0556" width="2.77778" height="2.77778" rx="0.5" stroke="white" stroke-width="2" mask="url(#path-15-inside-15_1_2183)"/>
+</svg>

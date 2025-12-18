@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org" th:fragment="layout (title, head, header, content, footer, scripts)">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title th:replace="${title}">NETRO | 디지털트윈, 스마트관제시스템, ICT 전문기업 (주)네트로</title>
+  <link rel="stylesheet" th:href="@{/css/common.css}">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <th:block th:replace="${head}">
+    <!-- 추가 CSS, 메타 태그 등을 여기에 정의 -->
+  </th:block>
+</head>
+<body>
+  <header th:replace="${header}">
+    <!-- 헤더 내용 -->
+  </header>
+  
+  <main th:replace="${content}">
+    <!-- 메인 컨텐츠가 여기에 삽입됩니다 -->
+  </main>
+  
+  <footer th:replace="${footer}">
+    <!-- 푸터 내용 -->
+  </footer>
+  
+  <th:block th:replace="${scripts}">
+    <!-- 추가 JavaScript를 여기에 정의 -->
+  </th:block>
+  <script th:src="@{/js/jquery/jquery-3.7.1.min.js}"></script>
+  <script th:src="@{/js/header.js}"></script>
+</body>
+</html>

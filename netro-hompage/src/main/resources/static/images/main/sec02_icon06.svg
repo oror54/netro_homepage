@@ -1,0 +1,18 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="15.5" cy="15" r="2" stroke="white"/>
+<circle cx="26.125" cy="6.875" r="1.375" stroke="white"/>
+<circle cx="26.125" cy="11.875" r="1.375" stroke="white"/>
+<circle cx="26.125" cy="18.125" r="1.375" stroke="white"/>
+<circle cx="26.125" cy="23.125" r="1.375" stroke="white"/>
+<circle cx="4.875" cy="6.875" r="1.375" stroke="white"/>
+<circle cx="4.875" cy="11.875" r="1.375" stroke="white"/>
+<circle cx="9.875" cy="9.375" r="1.375" stroke="white"/>
+<circle cx="8.625" cy="15" r="1.375" stroke="white"/>
+<circle cx="22.375" cy="15" r="1.375" stroke="white"/>
+<circle cx="21.125" cy="9.375" r="1.375" stroke="white"/>
+<circle cx="9.875" cy="20.625" r="1.375" stroke="white"/>
+<circle cx="4.875" cy="18.125" r="1.375" stroke="white"/>
+<circle cx="21.125" cy="20.625" r="1.375" stroke="white"/>
+<circle cx="4.875" cy="23.125" r="1.375" stroke="white"/>
+<path d="M17.375 13.125L19.875 10.625M17.375 16.875L19.875 19.375M13.625 16.875L11.125 19.375M13.625 13.125L11.125 10.625M22.375 8.75L24.875 7.5M22.375 10L24.875 11.25M22.375 20L24.875 18.75M22.375 21.25L24.875 22.5M8.625 8.75L6.125 7.5M8.625 10L6.125 11.25M8.625 20L6.125 18.75M8.625 21.25L6.125 22.5M9.875 15H13.625M17.375 15H21.125" stroke="white" stroke-linecap="round"/>
+</svg>

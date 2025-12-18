@@ -1,0 +1,128 @@
+<div th:fragment="footer" class="footer">
+	<div class="footer-wrap">
+		<!-- 푸터 네비 -->
+		<div class="footer-innner">
+			<div class="foot-nav">
+				<ul class="depth1">
+					<li>
+						<span>About</span>
+						<ul class="depth2">
+							<li>
+								<a th:href="@{/about/company}">회사소개</a>
+							</li>
+							<li>
+								<a th:href="@{/about/ceo}">CEO 인사말</a>
+							</li>
+							<li>
+								<a th:href="@{/about/history}">연혁</a>
+							</li>
+							<li>
+								<a th:href="@{/about/awards}">수상/인증</a>
+							</li>
+						</ul>
+					</li>
+					<li>
+						<span>Solution</span>
+						<ul class="depth2">
+							<li>
+								<a th:href="@{/solution/digital-twin}">디지털 트윈 시스템</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/ax-ai}">AX 인공지능 전환 솔루션</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/disaster-safety}">재난·안전 통합 플랫폼</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/internal-control}">내부 통제 시스템</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/smart-monitoring}">스마트 관제 시스템</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/data-platform}">통합 데이터 플랫폼</a>
+							</li>
+							<li>
+								<a th:href="@{/solution/ip-camera}">IP 카메라군</a>
+							</li>
+						</ul>
+					</li>
+					<li>
+						<span>News</span>
+						<ul class="depth2">
+							<li>
+								<a th:href="@{/news/news}">뉴스</a>
+							</li>
+							<li>
+								<a th:href="@{/news/blog}">블로그</a>
+							</li>
+						</ul>
+					</li>
+					<li>
+						<a th:href="@{/contact}">Contact us</a>
+					</li>
+					<li>
+						<a th:href="@{/location}">Location</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<!-- 푸터 인포 -->
+		<div class="footer-innner">
+			<div class="foot-info">
+				<div class="logo">
+					<a th:href="@{/}">
+						<img th:src="@{/images/logo_white.svg}" alt="NETRO" />
+					</a>
+				</div>
+				<!-- info -->
+				<div class="info-wrap">
+                    <!-- 대구 -->
+					<div class="info">
+						<div class="inf address">
+							<span>대구</span>
+							<div class="inn">
+								<p class="postcode">42250</p>
+								<p>대구광역시 수성구 알파시티1로42길 11 (대흥동), 태왕알파시티수성 A동 809~8012호</p>
+							</div>
+						</div>
+						<div class="inf tell">
+                            	<span>TEL.</span>
+                                <p>053-270-9888</p>
+                        </div>
+						<div class="inf fax">
+                            	<span>FAX.</span>
+                                <p>053-252-9885</p>
+                        </div>
+					</div>
+                    <!-- 경북 -->
+                    <div class="info">
+						<div class="inf address">
+							<span>경북</span>
+							<div class="inn">
+								<p class="postcode">36672</p>
+								<p>경상북도 안동시 대안로 2-1 (태화동)</p>
+							</div>
+						</div>
+					</div>
+                    <!-- 공장 -->
+                    <div class="info">
+						<div class="inf address">
+							<span>공장</span>
+							<div class="inn">
+								<p class="postcode">41072</p>
+								<p>대구광역시 동구 메디밸리로 5-25 (대림동), 대림빌딩 302호</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+        <!-- 카피라이터 -->
+         	<div class="footer-innner copyright">
+                <div class="inn">
+                    <p>Copyrights 2025 © NETRO All Rights Reserved.</p>
+                </div>
+            </div>
+	</div>
+</div>
