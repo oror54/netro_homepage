@@ -163,4 +163,48 @@ public class NewsService {
             .limit(limit)
             .collect(Collectors.toList());
     }
+
+    public News getPreviousNews(Long currentId, String type) {
+        News currentNews = getNewsById(currentId);
+        if (currentNews == null) {
+            return null;
+        }
+        
+        List<News> sameTypeNews = getNewsByType(type);
+        int currentIndex = -1;
+        for (int i = 0; i < sameTypeNews.size(); i++) {
+            if (sameTypeNews.get(i).getId().equals(currentId)) {
+                currentIndex = i;
+                break;
+            }
+        }
+        
+        // 다음 인덱스가 있으면 반환 (날짜가 더 오래된 것, 리스트에서 더 아래쪽)
+        if (currentIndex >= 0 && currentIndex < sameTypeNews.size() - 1) {
+            return sameTypeNews.get(currentIndex + 1);
+        }
+        return null;
+    }
+
+    public News getNextNews(Long currentId, String type) {
+        News currentNews = getNewsById(currentId);
+        if (currentNews == null) {
+            return null;
+        }
+        
+        List<News> sameTypeNews = getNewsByType(type);
+        int currentIndex = -1;
+        for (int i = 0; i < sameTypeNews.size(); i++) {
+            if (sameTypeNews.get(i).getId().equals(currentId)) {
+                currentIndex = i;
+                break;
+            }
+        }
+        
+        // 이전 인덱스가 있으면 반환 (날짜가 더 최신인 것, 리스트에서 더 위쪽)
+        if (currentIndex > 0) {
+            return sameTypeNews.get(currentIndex - 1);
+        }
+        return null;
+    }
 }

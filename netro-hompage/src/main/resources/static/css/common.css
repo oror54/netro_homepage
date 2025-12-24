@@ -178,11 +178,15 @@ body.act { overflow: hidden; }
 .maxw250 { max-width: 250px !important; } 
 .maxw270 { max-width: 270px !important; } 
 .maxw400 { max-width: 400px !important; } 
-.maxw410 { max-width: 410px !important; } 
+.maxw410 { max-width: 410px !important; }
+.maxw430 { max-width: 430px !important;}
 .maxw480 { max-width: 480px !important; } 
 .maxw510 { max-width: 510px !important; } 
 .maxw500 { max-width: 500px !important; } 
 .maxw520 { max-width: 520px !important; } 
+.maxw580 { max-width: 580px !important; } 
+.maxw590 { max-width: 590px !important; } 
+.maxw600 { max-width: 600px !important; } 
 .maxw800 { max-width: 800px !important; } 
 .maxw900 { max-width: 900px !important; } 
 .maxw930 { max-width: 930px !important; } 

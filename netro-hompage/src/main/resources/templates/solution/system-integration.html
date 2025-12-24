@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+
+<head>
+    <title th:fragment="title">디지털트윈시스템 - NETRO</title>
+    <th:block th:fragment="head">
+        <!-- 페이지별 추가 head 내용 -->
+        <link rel="stylesheet" th:href="@{/css/sub.css}">
+    </th:block>
+</head>
+
+<body>
+    <header th:fragment="header">
+        <th:block th:replace="~{layout/fragments/header :: header('solution', 'system-integration')}"></th:block>
+    </header>
+
+    <main th:fragment="content" class="page-solution system-integration">
+        <div class="bg">
+            <div class="bg-deco deco-left"></div>
+            <div class="bg-deco deco-right"></div>
+            <div class="bg-base"></div>
+        </div>
+        <div class="container">
+            <!--breadcrumb  -->
+            <section class="page-header">
+                <div class="wrap">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a class="bc-home" href="/" aria-label="Home">
+                                    <i class="home"></i>
+                                </a></li>
+                            <li><span>SOLUTION</span></li>
+                            <li><span class="bc-current" aria-current="page">시스템 통합</span></li>
+                        </ol>
+                    </nav>
+                    <h1 class="page-h1">System Integration</h1>
+                </div>
+            </section>
+            <!-- 디지털트윈시스템 내용 -->
+            <section class="main">
+                <div class="wrap">
+                    <div class="contents">
+                       
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer th:fragment="footer">
+        <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
+    </footer>
+
+    <th:block th:fragment="scripts">
+
+        <!-- 페이지별 추가 스크립트 -->
+        <script>
+            (function waitForJQuery() {
+                if (!window.jQuery) {
+                    return setTimeout(waitForJQuery, 30);
+                }
+                var $ = window.jQuery;
+                $(function () {
+                    var $decoLeft = $('.system-integration .deco-left');
+                    var $decoRight = $('.system-integration .deco-right');
+                    var ticking = false;
+
+                    // 페이지 로드 시 도형이 서서히 나타나는 효과
+                    setTimeout(function () { $decoLeft.addClass('fade-in'); }, 200);
+                    setTimeout(function () { $decoRight.addClass('fade-in'); }, 400);
+
+                    function updateParallax() {
+                        var scrollTop = $(window).scrollTop();
+
+                        // 스크롤 위치를 기반으로 이동 거리 계산
+                        // 각 도형마다 다른 속도로 움직임 (0.3, 0.5는 이동 속도 비율)
+                        var leftMoveY = scrollTop * 0.3;
+                        var rightMoveY = scrollTop * 0.5;
+
+                        // 3D 효과를 위한 약간의 회전 추가
+                        var leftRotateY = scrollTop * 0.02;
+                        var rightRotateY = scrollTop * -0.02;
+
+                        // 3D transform 적용 (translateZ는 fade-in 후에만 적용)
+                        if ($decoLeft.hasClass('fade-in')) {
+                            $decoLeft.css('transform', 'translateY(' + leftMoveY + 'px) translateZ(0) rotateY(' + leftRotateY + 'deg)');
+                        }
+                        if ($decoRight.hasClass('fade-in')) {
+                            $decoRight.css('transform', 'translateY(' + rightMoveY + 'px) translateZ(0) rotateY(' + rightRotateY + 'deg)');
+                        }
+
+                        ticking = false;
+                    }
+
+                    function requestTick() {
+                        if (!ticking) {
+                            requestAnimationFrame(updateParallax);
+                            ticking = true;
+                        }
+                    }
+
+                    // 스크롤 이벤트 리스너 (성능 최적화를 위해 requestAnimationFrame 사용)
+                    $(window).on('scroll', requestTick);
+
+                    // 초기 실행
+                    updateParallax();
+                });
+            })();
+        </script>
+    </th:block>
+</body>
+
+</html>

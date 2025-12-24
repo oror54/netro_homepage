@@ -23,9 +23,9 @@
 .header .nav .gnb .depth1 .dpt1.has-submenu:hover .depth2,
 .header .nav .gnb .depth1 .dpt1.has-submenu.on .depth2{opacity:1;visibility:visible}
 .header .nav .gnb .depth1 .dpt1 .depth2 .dpt2{display: flex; padding:8px 20px;transition:all .3s ease}
-.header .nav .gnb .depth1 .dpt1 .depth2 .dpt2 a{display:flex;padding-bottom: 16px; color:#fff; font-weight: 600; border-bottom: 1px solid #ffffff10; font-size:.875rem;letter-spacing:-.75px;line-height:1.4;transition:all .3s ease;text-align:center}
+.header .nav .gnb .depth1 .dpt1 .depth2 .dpt2 a{width: 100%; display:flex;padding-bottom: 16px; color:#fff; font-weight: 600; border-bottom: 1px solid #ffffff10; font-size:.875rem;letter-spacing:-.75px;line-height:1.4;transition:all .3s ease;text-align:center}
 .header .nav .gnb .depth1 .dpt1 .depth2 .dpt2{display: flex; padding:8px 20px;transition:all .3s ease}
-.header .nav .gnb .depth1 .dpt1 .depth2 .dpt2:last-child a{padding-bottom: 0;}
+.header .nav .gnb .depth1 .dpt1 .depth2 .dpt2:last-child{padding-bottom: 0;}
 .header .nav .gnb .depth1 .dpt1 .depth2 .dpt2:hover a,.header .nav .gnb .depth1 .dpt1 .depth2 .dpt2.active a{color:#257DD7}
 .header .nav .gnb .depth1 .dpt1 .depth2 .dpt2.active a{font-weight:600}
 

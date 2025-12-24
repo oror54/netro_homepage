@@ -45,6 +45,13 @@ public class NewsController {
         }
         model.addAttribute("news", news);
         model.addAttribute("activeSubMenu", news.getType());
+        
+        // 이전글/다음글 추가
+        News previousNews = newsService.getPreviousNews(id, news.getType());
+        News nextNews = newsService.getNextNews(id, news.getType());
+        model.addAttribute("previousNews", previousNews);
+        model.addAttribute("nextNews", nextNews);
+        
         return "news/detail";
     }
 }

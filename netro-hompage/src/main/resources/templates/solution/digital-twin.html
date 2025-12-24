@@ -1,31 +1,240 @@
 <!DOCTYPE html>
-<html lang="ko" xmlns:th="http://www.thymeleaf.org" 
-      th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+
 <head>
     <title th:fragment="title">디지털트윈시스템 - NETRO</title>
     <th:block th:fragment="head">
         <!-- 페이지별 추가 head 내용 -->
+        <link rel="stylesheet" th:href="@{/css/sub.css}">
     </th:block>
 </head>
+
 <body>
     <header th:fragment="header">
         <th:block th:replace="~{layout/fragments/header :: header('solution', 'digital-twin')}"></th:block>
     </header>
-    
-    <div th:fragment="content">
-        <div class="page-content">
-            <h1>디지털트윈시스템</h1>
-            <!-- 디지털트윈시스템 내용 -->
+
+    <main th:fragment="content" class="page-solution digital-twin">
+        <div class="bg">
+            <div class="bg-deco deco-left"></div>
+            <div class="bg-deco deco-right"></div>
+            <div class="bg-base"></div>
         </div>
-    </div>
-    
+        <div class="container">
+            <!--breadcrumb  -->
+            <section class="page-header">
+                <div class="wrap">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a class="bc-home" href="/" aria-label="Home">
+                                    <i class="home"></i>
+                                </a></li>
+                            <li><span>SOLUTION</span></li>
+                            <li><span class="bc-current" aria-current="page">디지털트윈시스템</span></li>
+                        </ol>
+                    </nav>
+                    <h1 class="page-h1">Digital Twin System</h1>
+                </div>
+            </section>
+            <!-- 디지털트윈시스템 내용 -->
+            <section class="main">
+                <div class="wrap">
+                    <div class="contents">
+                        <div class="content">
+                            <div class="title-wrap">
+                                <h4 class="title-lead maxw580">현장의 데이터를 3D로 연결하여
+                                    위험을 예측하고 대응을 자동화합니다</h4>
+                                <p class="title-desc maxw580">CCTV·기상·환경센서·시설/운영 데이터를 실시간 연계해 3D/GIS에서 한눈에 관제하고,
+                                    AI 분석·예측과 시뮬레이션으로 재난/안전 대응을 빠르게 검증합니다.</p>
+                                <div class="tag-row">
+                                    <span class="tag">#실시간 데이터 연계</span>
+                                    <span class="tag">#3D/GIS</span>
+                                    <span class="tag">#AI 예측/진단</span>
+                                    <span class="tag">#시뮬레이션</span>
+                                    <span class="tag">#알림/원격제어</span>
+                                </div>
+                            </div>
+                            <div class="core-cards digital-twin-cards">
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico01"></div>
+                                    </div>
+                                    <div class="label">데이터 수집·정제</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico02"></div>
+                                    </div>
+                                    <div class="label">3D/GIS 시각화</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico03"></div>
+                                    </div>
+                                    <div class="label">예측·시뮬레이션</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico04"></div>
+                                    </div>
+                                    <div class="label">알림·운영 자동화</div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="title-wrap">
+                                <h4 class="title-lead">네트로의 디지털 트윈 시스템</h4>
+                                <p class="title-desc">현장을 3D/GIS로 가시화하고, 위험을 예측해 선제 대응을 지원합니다.</p>
+                            </div>
+                            <div class="containers">
+                                <!-- Operational View -->
+                                <div class="container">
+                                    <div class="feature-head">
+                                        <div class="eyebrow">Operational View</div>
+                                        <div class="con">
+                                            <h5>통합 관제</h5>
+                                            <div class="desc">
+                                                <p>실시간 장비·현장·이벤트를 단일 화면에서 확인합니다.</p>
+                                                <p>CCTV/센서/운영 데이터를 위치 기반으로 연결해 “상황→원인→조치” 흐름을 단축합니다.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- 화면  -->
+                                    <div class="shot-wrap">
+                                        <div class="image">
+                                            <img th:src="@{/images/solution/image/digital-twin-image01.png}"
+                                                alt="통합 관제">
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Predictive -->
+                                <div class="container">
+                                    <div class="feature-head">
+                                        <div class="eyebrow">Predictive</div>
+                                        <div class="con">
+                                            <h5>위험 예측과<br>조기 탐지</h5>
+                                            <div class="desc">
+                                                <p>과거 이력 + 실시간 흐름을 기반으로 이상 징후를 조기 탐지합니다.</p>
+                                                <p>우선순위를 자동 산정해 “먼저 봐야 할 알람”을 줄여줍니다.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- 화면  -->
+                                    <div class="shot-wrap">
+                                        <div class="image">
+                                            <img th:src="@{/images/solution/image/digital-twin-image02.png}"
+                                                alt="위험 예측과 조기 탐지">
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- What-if -->
+                                <div class="container">
+                                    <div class="feature-head">
+                                        <div class="eyebrow">What-if</div>
+                                        <div class="con">
+                                            <h5>시뮬레이션 기반<br>의사결정</h5>
+                                            <div class="desc">
+                                                <p>강우·수위·교통량 등 변수를 바꿔 대응 시나리오를 즉시 비교합니다.</p>
+                                                <p>결과는 대시보드/리포트로 자동 저장되어 사후평가까지 연결됩니다.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- 화면  -->
+                                    <div class="shot-wrap">
+                                        <div class="image">
+                                            <img th:src="@{/images/solution/image/digital-twin-image03.png}"
+                                                alt="시뮬레이션 기반 의사결정">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="content link-section">
+                            <div class="title-wrap">
+                                <h4 class="title-lead">
+                                    네트로의 디지털 트윈,<br>
+                                    목적과 범위부터 함께 설계합니다.
+                                </h4>
+                                <p class="title-desc">
+                                    센서·CCTV·기상·운영 데이터를 통합해 3D/GIS로 한눈에 파악합니다.<br>
+                                    이상 징후를 조기 탐지하고, 시뮬레이션으로 대응 시나리오를 빠르게 검증합니다.
+                                </p>
+                            </div>
+                            <div class="image-video-play-link">
+                                <a href="">
+                                <i class="play-icon"></i>
+                                 </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
     <footer th:fragment="footer">
         <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
     </footer>
-    
+
     <th:block th:fragment="scripts">
+
         <!-- 페이지별 추가 스크립트 -->
+        <script>
+            (function waitForJQuery() {
+                if (!window.jQuery) {
+                    return setTimeout(waitForJQuery, 30);
+                }
+                var $ = window.jQuery;
+                $(function () {
+                    var $decoLeft = $('.digital-twin .deco-left');
+                    var $decoRight = $('.digital-twin .deco-right');
+                    var ticking = false;
+
+                    // 페이지 로드 시 도형이 서서히 나타나는 효과
+                    setTimeout(function () { $decoLeft.addClass('fade-in'); }, 200);
+                    setTimeout(function () { $decoRight.addClass('fade-in'); }, 400);
+
+                    function updateParallax() {
+                        var scrollTop = $(window).scrollTop();
+
+                        // 스크롤 위치를 기반으로 이동 거리 계산
+                        // 각 도형마다 다른 속도로 움직임 (0.3, 0.5는 이동 속도 비율)
+                        var leftMoveY = scrollTop * 0.3;
+                        var rightMoveY = scrollTop * 0.5;
+
+                        // 3D 효과를 위한 약간의 회전 추가
+                        var leftRotateY = scrollTop * 0.02;
+                        var rightRotateY = scrollTop * -0.02;
+
+                        // 3D transform 적용 (translateZ는 fade-in 후에만 적용)
+                        if ($decoLeft.hasClass('fade-in')) {
+                            $decoLeft.css('transform', 'translateY(' + leftMoveY + 'px) translateZ(0) rotateY(' + leftRotateY + 'deg)');
+                        }
+                        if ($decoRight.hasClass('fade-in')) {
+                            $decoRight.css('transform', 'translateY(' + rightMoveY + 'px) translateZ(0) rotateY(' + rightRotateY + 'deg)');
+                        }
+
+                        ticking = false;
+                    }
+
+                    function requestTick() {
+                        if (!ticking) {
+                            requestAnimationFrame(updateParallax);
+                            ticking = true;
+                        }
+                    }
+
+                    // 스크롤 이벤트 리스너 (성능 최적화를 위해 requestAnimationFrame 사용)
+                    $(window).on('scroll', requestTick);
+
+                    // 초기 실행
+                    updateParallax();
+                });
+            })();
+        </script>
     </th:block>
 </body>
-</html>
 
+</html>

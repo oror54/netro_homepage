@@ -1,31 +1,174 @@
 <!DOCTYPE html>
-<html lang="ko" xmlns:th="http://www.thymeleaf.org" 
-      th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+
 <head>
     <title th:fragment="title">수상/인증 - NETRO</title>
     <th:block th:fragment="head">
         <!-- 페이지별 추가 head 내용 -->
+        <link rel="stylesheet" th:href="@{/css/sub.css}">
     </th:block>
 </head>
+
 <body>
     <header th:fragment="header">
         <th:block th:replace="~{layout/fragments/header :: header('about', 'awards')}"></th:block>
     </header>
-    
-    <div th:fragment="content">
-        <div class="page-content">
-            <h1>수상/인증</h1>
-            <!-- 수상/인증 내용 -->
+
+    <main th:fragment="content" class="page-about awards">
+        <div class="bg">
+            <div class="bg-deco deco-left"></div>
+            <div class="bg-deco deco-right"></div>
+            <div class="bg-base"></div>
         </div>
-    </div>
-    
+        <div class="container">
+            <!--breadcrumb  -->
+            <section class="page-header">
+                <div class="wrap">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a class="bc-home" href="/" aria-label="Home">
+                                    <i class="home"></i>
+                                </a></li>
+                            <li><span>ABOUT</span></li>
+                            <li><span class="bc-current" aria-current="page">수상/인증</span></li>
+                        </ol>
+                    </nav>
+                    <h1 class="page-h1">Awards & Certifications</h1>
+                </div>
+            </section>
+            <section class="main">
+                <div class="wrap awards-wrap">
+                    <div class="awards-grid">
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards01-01.jpg}" alt="기업부설연구소 인정서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">기업부설연구소 인정서</p>
+                                <p class="award-desc">기업부설연구소 인정서</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards02-01.jpg}" alt="특허증">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">특허증</p>
+                                <p class="award-desc">의심영상 구분식별 방식의 영상관제 방법</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards03-01.jpg}" alt="소프트웨어품질인증서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">소프트웨어품질인증서</p>
+                                <p class="award-desc">스마트관제 서버 v3.0 (1등급)</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards04-01.jpg}" alt="소프트웨어품질인증서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">소프트웨어품질인증서</p>
+                                <p class="award-desc">스마트관제 클라이언트 v3.0 (1등급)</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards05-01.jpg}" alt="소프트웨어품질인증서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">소프트웨어품질인증서</p>
+                                <p class="award-desc">스마트관제 인텔리넷 v2.0 (1등급)</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards06-01.jpg}" alt="소프트웨어품질인증서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">소프트웨어품질인증서</p>
+                                <p class="award-desc">내부통제시스템 v1.0 (1등급)</p>
+                            </div>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-image">
+                                <img th:src="@{/images/awards/awards07-01.jpg}" alt="소프트웨어품질인증서">
+                            </div>
+                            <div class="award-info">
+                                <p class="award-title">소프트웨어품질인증서</p>
+                                <p class="award-desc">스마트홍수관리시스템 v1.0 (1등급)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
     <footer th:fragment="footer">
         <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
     </footer>
-    
+
     <th:block th:fragment="scripts">
         <!-- 페이지별 추가 스크립트 -->
+         <script>
+            (function waitForJQuery() {
+                if (!window.jQuery) {
+                    return setTimeout(waitForJQuery, 30);
+                }
+                var $ = window.jQuery;
+                $(function () {
+                    var $decoLeft = $('.awards .deco-left');
+                    var $decoRight = $('.awards .deco-right');
+                    var ticking = false;
+
+                    // 페이지 로드 시 도형이 서서히 나타나는 효과
+                    setTimeout(function () { $decoLeft.addClass('fade-in'); }, 200);
+                    setTimeout(function () { $decoRight.addClass('fade-in'); }, 400);
+
+                    function updateParallax() {
+                        var scrollTop = $(window).scrollTop();
+
+                        // 스크롤 위치를 기반으로 이동 거리 계산
+                        // 각 도형마다 다른 속도로 움직임 (0.3, 0.5는 이동 속도 비율)
+                        var leftMoveY = scrollTop * 0.3;
+                        var rightMoveY = scrollTop * 0.5;
+
+                        // 3D 효과를 위한 약간의 회전 추가
+                        var leftRotateY = scrollTop * 0.02;
+                        var rightRotateY = scrollTop * -0.02;
+
+                        // 3D transform 적용 (translateZ는 fade-in 후에만 적용)
+                        if ($decoLeft.hasClass('fade-in')) {
+                            $decoLeft.css('transform', 'translateY(' + leftMoveY + 'px) translateZ(0) rotateY(' + leftRotateY + 'deg)');
+                        }
+                        if ($decoRight.hasClass('fade-in')) {
+                            $decoRight.css('transform', 'translateY(' + rightMoveY + 'px) translateZ(0) rotateY(' + rightRotateY + 'deg)');
+                        }
+
+                        ticking = false;
+                    }
+
+                    function requestTick() {
+                        if (!ticking) {
+                            requestAnimationFrame(updateParallax);
+                            ticking = true;
+                        }
+                    }
+
+                    // 스크롤 이벤트 리스너 (성능 최적화를 위해 requestAnimationFrame 사용)
+                    $(window).on('scroll', requestTick);
+
+                    // 초기 실행
+                    updateParallax();
+                });
+            })();
+        </script>
     </th:block>
 </body>
-</html>
 
+</html>

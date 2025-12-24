@@ -13,24 +13,24 @@ public class SolutionController {
         return "solution/digital-twin";
     }
     
-    @GetMapping("/ax-ai")
-    public String axAi() {
-        return "solution/ax-ai";
+    @GetMapping("/manufacturing-dx")
+    public String manufacturingDx() {
+        return "solution/manufacturing-dx";
     }
     
-    @GetMapping("/disaster-safety")
-    public String disasterSafety() {
-        return "solution/disaster-safety";
+    @GetMapping("/ai-data-platform")
+    public String aiDataPlatform() {
+        return "solution/ai-data-platform";
     }
     
-    @GetMapping("/internal-control")
-    public String internalControl() {
-        return "solution/internal-control";
+    @GetMapping("/digital-green-sw")
+    public String digitalGreenSw() {
+        return "solution/digital-green-sw";
     }
     
-    @GetMapping("/smart-monitoring")
-    public String smartMonitoring() {
-        return "solution/smart-monitoring";
+    @GetMapping("/data-dam")
+    public String dataDam() {
+        return "solution/data-dam";
     }
     
     @GetMapping("/data-platform")
@@ -38,11 +38,17 @@ public class SolutionController {
         return "solution/data-platform";
     }
     
-    @GetMapping("/ip-camera")
-    public String ipCamera() {
-        return "solution/ip-camera";
+    @GetMapping("/system-integration")
+    public String systemIntegration() {
+        return "solution/system-integration";
+    }
+    
+    @GetMapping("/subscription-business")
+    public String subscriptionBusiness() {
+        return "solution/subscription-business";
     }
 }
+
 
 
 

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"
+    th:replace="~{layout/base :: layout(~{::title}, ~{::head}, ~{::header}, ~{::content}, ~{::footer}, ~{::scripts})}">
+
+<head>
+    <title th:fragment="title">구독비즈니스플랫폼 - NETRO</title>
+    <th:block th:fragment="head">
+        <!-- 페이지별 추가 head 내용 -->
+        <link rel="stylesheet" th:href="@{/css/sub.css}">
+    </th:block>
+</head>
+
+<body>
+    <header th:fragment="header">
+        <th:block th:replace="~{layout/fragments/header :: header('solution', 'subscription-business')}"></th:block>
+    </header>
+
+    <main th:fragment="content" class="page-solution subscription-business">
+        <div class="bg">
+            <div class="bg-deco deco-left"></div>
+            <div class="bg-deco deco-right"></div>
+            <div class="bg-base"></div>
+        </div>
+        <div class="container">
+            <!--breadcrumb  -->
+            <section class="page-header">
+                <div class="wrap">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <ol>
+                            <li><a class="bc-home" href="/" aria-label="Home">
+                                    <i class="home"></i>
+                                </a></li>
+                            <li><span>SOLUTION</span></li>
+                            <li><span class="bc-current" aria-current="page">구독비즈니스플랫폼</span></li>
+                        </ol>
+                    </nav>
+                    <h1 class="page-h1">Subscription Business Platform</h1>
+                </div>
+            </section>
+            <!-- 구독비즈니스플랫폼 내용 -->
+            <section class="main">
+                <div class="wrap">
+                    <div class="contents">
+                        <div class="content">
+                            <div class="title-wrap">
+                                <h4 class="title-lead maxw430">구독 비즈니스를 설계하고 운영하며 확장시키는 플랫폼</h4>
+                                <p class="title-desc maxw430">결제 · 정산 · 데이터 · 자동화 · 확장까지 구독 비즈니스에 필요한 모든 운영 요소를 하나로
+                                    제공합니다.</p>
+                                <div class="tag-row">
+                                    <span class="tag">#수수료 15%</span>
+                                    <span class="tag">#구매확정 +7일 정산</span>
+                                    <span class="tag">#광고비 0원</span>
+                                </div>
+                            </div>
+                            <div class="core-cards subscription-business-cards">
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico01"></div>
+                                    </div>
+                                    <div class="label">구독설정</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico02"></div>
+                                    </div>
+                                    <div class="label">큐레이션</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico03"></div>
+                                    </div>
+                                    <div class="label">결제/정산</div>
+                                </article>
+                                <article class="core-card">
+                                    <div class="icon">
+                                        <div class="ico04"></div>
+                                    </div>
+                                    <div class="label">마케팅</div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="title-wrap">
+                                <h4 class="title-lead">네트로의 구독 비즈니스 플랫폼</h4>
+                                <p class="title-desc">구독 운영 전 과정을 <b class="blue">하나의 흐름으로 통합·자동화</b>해 운영비를 줄이고 LTV를
+                                    높입니다.</p>
+                            </div>
+                            <div class="box-wrap subscription-business">
+                                <div class="box">
+                                    <div class="icon">
+                                        <div class="ico1"></div>
+                                    </div>
+                                    <div class="tit">빠른 정산</div>
+                                    <div class="text">구매확정 후 +7일 정산으로 현금흐름을 안정화합니다.</div>
+                                </div>
+                                <div class="box">
+                                    <div class="icon">
+                                        <div class="ico2"></div>
+                                    </div>
+                                    <div class="tit">구독 특화 운영 + ESG</div>
+                                    <div class="text">구독 UX와 투명 공개 구조로 신뢰를 만듭니다.</div>
+                                </div>
+                                <div class="box">
+                                    <div class="icon">
+                                        <div class="ico3"></div>
+                                    </div>
+                                    <div class="tit">광고비 없는 성장 구조</div>
+                                    <div class="text">콘텐츠/기획 기반 전환으로 재구독을 유도합니다.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="containers">
+                                <div class="container">
+                                        <div class="container-text">
+                                            <h5>구독 운영의 복잡함을<br>
+                                                하나의 구조로 단순화합니다.</h5>
+                                            <div class="text">
+                                                <p>결제, 정산, 마케팅, 데이터 관리를
+                                                    각각의 기능이 아닌<br>
+                                                    하나의 운영 흐름으로 통합합니다.<br>
+                                                    운영 비용은 줄이고, 반복 매출은 안정적으로 성장할 수 있도록<br>
+                                                    구독 비즈니스의 핵심 구조를 제공합니다.</p>
+                                            </div>
+                                        </div>
+
+                                    <!-- 화면  -->
+                                    <div class="shot-wrap subscription-business">
+                                        <div class="image">
+                                            <img th:src="@{/images/solution/image/subscription-business-image01.png}"
+                                                alt="구독 운영의 복잡함을 하나의 구조로 단순화">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="content link-section">
+                            <div class="title-wrap">
+                                <h4 class="title-lead">
+                                  구독 비즈니스, 구조부터 함께 설계합니다.
+                                </h4>
+                                <p class="title-desc">
+                                    도입 상담부터 운영 설계까지 빠르게 연결해드립니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer th:fragment="footer">
+        <th:block th:replace="~{layout/fragments/footer :: footer}"></th:block>
+    </footer>
+
+    <th:block th:fragment="scripts">
+
+        <!-- 페이지별 추가 스크립트 -->
+        <script>
+            (function waitForJQuery() {
+                if (!window.jQuery) {
+                    return setTimeout(waitForJQuery, 30);
+                }
+                var $ = window.jQuery;
+                $(function () {
+                    var $decoLeft = $('.subscription-business .deco-left');
+                    var $decoRight = $('.subscription-business .deco-right');
+                    var ticking = false;
+
+                    // 페이지 로드 시 도형이 서서히 나타나는 효과
+                    setTimeout(function () { $decoLeft.addClass('fade-in'); }, 200);
+                    setTimeout(function () { $decoRight.addClass('fade-in'); }, 400);
+
+                    function updateParallax() {
+                        var scrollTop = $(window).scrollTop();
+
+                        // 스크롤 위치를 기반으로 이동 거리 계산
+                        // 각 도형마다 다른 속도로 움직임 (0.3, 0.5는 이동 속도 비율)
+                        var leftMoveY = scrollTop * 0.3;
+                        var rightMoveY = scrollTop * 0.5;
+
+                        // 3D 효과를 위한 약간의 회전 추가
+                        var leftRotateY = scrollTop * 0.02;
+                        var rightRotateY = scrollTop * -0.02;
+
+                        // 3D transform 적용 (translateZ는 fade-in 후에만 적용)
+                        if ($decoLeft.hasClass('fade-in')) {
+                            $decoLeft.css('transform', 'translateY(' + leftMoveY + 'px) translateZ(0) rotateY(' + leftRotateY + 'deg)');
+                        }
+                        if ($decoRight.hasClass('fade-in')) {
+                            $decoRight.css('transform', 'translateY(' + rightMoveY + 'px) translateZ(0) rotateY(' + rightRotateY + 'deg)');
+                        }
+
+                        ticking = false;
+                    }
+
+                    function requestTick() {
+                        if (!ticking) {
+                            requestAnimationFrame(updateParallax);
+                            ticking = true;
+                        }
+                    }
+
+                    // 스크롤 이벤트 리스너 (성능 최적화를 위해 requestAnimationFrame 사용)
+                    $(window).on('scroll', requestTick);
+
+                    // 초기 실행
+                    updateParallax();
+                });
+            })();
+        </script>
+    </th:block>
+</body>
+
+</html>
